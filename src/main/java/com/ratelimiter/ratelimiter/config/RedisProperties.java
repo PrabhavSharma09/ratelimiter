@@ -10,7 +10,7 @@ import redis.clients.jedis.JedisPoolConfig;
 
 @Component
 @Data
-@ConfigurationProperties(prefix = "spring-redis")
+@ConfigurationProperties(prefix = "redis")
 public class RedisProperties {
     private String host = "localhost";
     private int port = 6379;
